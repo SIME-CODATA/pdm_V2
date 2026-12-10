@@ -1,7 +1,9 @@
 import { metaDetailSchema, metasListSchema } from './metas.schemas'
 import type { MetaDetail, MetasList } from './metas.schemas'
-// Usar proxy /pdm-api no desenvolvimento e o mesmo caminho /api/site em produção.
-const apiBase = (import.meta.env.VITE_METAS_API_URL || '/pdm-api/api/site').replace(/\/$/, '')
+// Dev: proxy Vite; build de produção: caminho absoluto servido pelo Traefik.
+// VITE_METAS_API_URL pode sobrescrever o padrão em cada ambiente.
+export const apiBase = ((import.meta.env.VITE_METAS_API_URL as string | undefined)?.trim()
+  || (import.meta.env.DEV ? '/pdm-api/api/site' : '/api/site')).replace(/\/+$/, '')
 async function fetchJson(path: string, signal?: AbortSignal): Promise<unknown> {
   const res = await fetch(`${apiBase}/${path}`, { signal, headers: { Accept: 'application/json' } })
   if (!res.ok) throw new Error(`API de metas: HTTP ${res.status} (${path})`)
@@ -33,4 +35,19 @@ export const getMascaraGeojson = (signal?: AbortSignal): Promise<unknown> =>
 export const getMetaPublishedGeojson = (code: string, signal?: AbortSignal): Promise<unknown> => {
   if (!/^\d{1,3}$/.test(code)) throw new Error('Código inválido')
   return fetchJson(`metas/${code.padStart(2, '0')}/fontes/geojson`, signal)
+}
+
+/** Novas geometrias públicas: a URL aponta sempre para a versão ativa. */
+export const getActiveMetaLayers = (signal?: AbortSignal): Promise<unknown> =>
+  fetchJson('camadas/metas', signal)
+/** Rotas auxiliares para consulta isolada e diagnóstico. */
+export const getMetaLineLayer = (signal?: AbortSignal): Promise<unknown> =>
+  fetchJson('camadas/metas?camada=linhas', signal)
+export const getMetaPolygonLayer = (signal?: AbortSignal): Promise<unknown> =>
+  fetchJson('camadas/metas?camada=poligonos', signal)
+export const getActiveMetaLayersInfo = (signal?: AbortSignal): Promise<unknown> =>
+  fetchJson('camadas/metas/info', signal)
+export const getActiveMetaLayersForCode = (code: string, signal?: AbortSignal): Promise<unknown> => {
+  if (!/^\d{1,3}$/.test(code)) throw new Error('Código de meta inválido')
+  return fetchJson(`camadas/metas/${code.padStart(2, '0')}`, signal)
 }

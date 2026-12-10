@@ -1,0 +1,1982 @@
+{
+  "56": {
+    "numero": "56",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "94": {
+    "numero": "94",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/194",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "101": {
+    "numero": "101",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/215",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "73": {
+    "numero": "73",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/189",
+      "map_legenda": "",
+      "map_rodape": "O mapa apresenta a regionalização parcial. o número de equipamentos e serviços por área de subprefeitura pode ainda ser alterado e a regionalização completa será apresentada ao longo da execução do Programa de Metas 2025-2028."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/249",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "98": {
+    "numero": "98",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "4": {
+    "numero": "04",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "80": {
+    "numero": "80",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "67": {
+    "numero": "67",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/247",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "130": {
+    "numero": "130",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "92": {
+    "numero": "92",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "102": {
+    "numero": "102",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "59": {
+    "numero": "59",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/244",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "63": {
+    "numero": "63",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/185",
+      "map_legenda": "",
+      "map_rodape": "O mapa apresenta a regionalização parcial. O número de equipamentos de saúde por área de subprefeitura pode ainda ser alterado e a regionalização completa será apresentada ao longo da execução do Programa de Metas 2025-2028."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/246",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "106": {
+    "numero": "106",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "88": {
+    "numero": "88",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "127": {
+    "numero": "127",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "123": {
+    "numero": "123",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "62": {
+    "numero": "62",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/245",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "79": {
+    "numero": "79",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/252",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "45": {
+    "numero": "45",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/233",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "55": {
+    "numero": "55",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/242",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "128": {
+    "numero": "128",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "82": {
+    "numero": "82",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "81": {
+    "numero": "81",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "70": {
+    "numero": "70",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "10": {
+    "numero": "10",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/226",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "118": {
+    "numero": "118",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "32": {
+    "numero": "32",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/168",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "126": {
+    "numero": "126",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "71": {
+    "numero": "71",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "29": {
+    "numero": "29",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/166",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "84": {
+    "numero": "84",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "97": {
+    "numero": "97",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "107": {
+    "numero": "107",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "78": {
+    "numero": "78",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "108": {
+    "numero": "108",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "93": {
+    "numero": "93",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/193",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/258",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "110": {
+    "numero": "110",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "119": {
+    "numero": "119",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "132": {
+    "numero": "132",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "96": {
+    "numero": "96",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "125": {
+    "numero": "125",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "112": {
+    "numero": "112",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "103": {
+    "numero": "103",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/216",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "117": {
+    "numero": "117",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "30": {
+    "numero": "30",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "86": {
+    "numero": "86",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/255",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "9": {
+    "numero": "09",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/225",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "23": {
+    "numero": "23",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/160",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/229",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "85": {
+    "numero": "85",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/254",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "72": {
+    "numero": "72",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/188",
+      "map_legenda": "",
+      "map_rodape": "O mapa apresenta a regionalização parcial dos Centros TEA. A regionalização completa será apresentada ao longo da execução do Programa de Metas 2025-2028."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "74": {
+    "numero": "74",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/250",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "64": {
+    "numero": "64",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/186",
+      "map_legenda": "",
+      "map_rodape": "O mapa apresenta a regionalização parcial. A regionalização completa será apresentada ao longo da execução do Programa de Metas 2025-2028."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "8": {
+    "numero": "08",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/224",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "1": {
+    "numero": "01",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/147",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/220",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "13": {
+    "numero": "13",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/151",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/228",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "38": {
+    "numero": "38",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/174",
+      "map_legenda": "",
+      "map_rodape": "Este mapa apresenta o trecho da Avenida Santo Amaro a ser requalificado."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/232",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "43": {
+    "numero": "43",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/179",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "18": {
+    "numero": "18",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/155",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "36": {
+    "numero": "36",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/172",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "53": {
+    "numero": "53",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/183",
+      "map_legenda": "1. Quadrilátero da República\r\n2. Triângulo Histórico\r\n3. Parque Dom Pedro II\r\n4. Esplanada da Liberdade",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/241",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "14": {
+    "numero": "14",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "24": {
+    "numero": "24",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/161",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "48": {
+    "numero": "48",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/181",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/236",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "76": {
+    "numero": "76",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/190",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/251",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "68": {
+    "numero": "68",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "120": {
+    "numero": "120",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/198",
+      "map_legenda": "",
+      "map_rodape": "Pode haver alteração do quantitativo de equipamentos por subprefeitura ao longo do quadriênio."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "91": {
+    "numero": "91",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "122": {
+    "numero": "122",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "87": {
+    "numero": "87",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/259",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "109": {
+    "numero": "109",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/218",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "66": {
+    "numero": "66",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "69": {
+    "numero": "69",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/248",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "83": {
+    "numero": "83",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/191",
+      "map_legenda": "",
+      "map_rodape": "O mapa apresenta a regionalização parcial. o número de CEUs por área de subprefeitura pode ainda ser alterado e a regionalização completa será apresentada ao longo da execução do Programa de Metas 2025-2028."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/253",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "95": {
+    "numero": "95",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/195",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "99": {
+    "numero": "99",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/214",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "75": {
+    "numero": "75",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "58": {
+    "numero": "58",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "111": {
+    "numero": "111",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/197",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "28": {
+    "numero": "28",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/165",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "27": {
+    "numero": "27",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/164",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "41": {
+    "numero": "41",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/177",
+      "map_legenda": "",
+      "map_rodape": "Este mapa apresenta a extensão prevista do Túnel Sena Madureira, podendo haver, ao longo do quadriênio, alterações em alguns trechos."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "15": {
+    "numero": "15",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/152",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "16": {
+    "numero": "16",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/153",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "35": {
+    "numero": "35",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/171",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/231",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "37": {
+    "numero": "37",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/173",
+      "map_legenda": "",
+      "map_rodape": "Este mapa apresenta a extensão prevista da Avenida Jornalista Roberto Marinho, podendo haver, ao longo do quadriênio, alterações em alguns trechos."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "44": {
+    "numero": "44",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/180",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "39": {
+    "numero": "39",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/175",
+      "map_legenda": "",
+      "map_rodape": "Este mapa apresenta o trecho da Avenida Presidente Juscelino Kubitschek a ser requalificado."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "54": {
+    "numero": "54",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/184",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "25": {
+    "numero": "25",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/162",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "26": {
+    "numero": "26",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/163",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "40": {
+    "numero": "40",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/176",
+      "map_legenda": "",
+      "map_rodape": "Este mapa apresenta a extensão total da Rua Ribeirão Claro."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "31": {
+    "numero": "31",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/167",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "42": {
+    "numero": "42",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/178",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "46": {
+    "numero": "46",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/234",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "60": {
+    "numero": "60",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "116": {
+    "numero": "116",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/219",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "114": {
+    "numero": "114",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "5": {
+    "numero": "05",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/223",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "77": {
+    "numero": "77",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "105": {
+    "numero": "105",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "47": {
+    "numero": "47",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/235",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "104": {
+    "numero": "104",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/217",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "131": {
+    "numero": "131",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "129": {
+    "numero": "129",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "50": {
+    "numero": "50",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/238",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "89": {
+    "numero": "89",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/256",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "61": {
+    "numero": "61",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "52": {
+    "numero": "52",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/182",
+      "map_legenda": "",
+      "map_rodape": "O número de requalificações urbanas por área de subprefeitura pode ainda ser alterado ao longo da execução do Programa de Metas 2025-2028."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/240",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "113": {
+    "numero": "113",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "124": {
+    "numero": "124",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "33": {
+    "numero": "33",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/169",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "34": {
+    "numero": "34",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/170",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/230",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "3": {
+    "numero": "03",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/222",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "12": {
+    "numero": "12",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/150",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "49": {
+    "numero": "49",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/237",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "65": {
+    "numero": "65",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/187",
+      "map_legenda": "",
+      "map_rodape": "Pode haver alteração do quantitativo de hospitais por subprefeitura ao longo do quadriênio."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "121": {
+    "numero": "121",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "51": {
+    "numero": "51",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/239",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "90": {
+    "numero": "90",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/192",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/257",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "17": {
+    "numero": "17",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/154",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "20": {
+    "numero": "20",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/157",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "22": {
+    "numero": "22",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/159",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "19": {
+    "numero": "19",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/156",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "21": {
+    "numero": "21",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/158",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "2": {
+    "numero": "02",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/148",
+      "map_legenda": "",
+      "map_rodape": "O mapa apresenta a regionalização parcial das intervenções. O número de parques requalificados por área de subprefeitura pode ainda ser alterado e a regionalização completa será apresentada ao longo da execução do Programa de Metas 2025-2028."
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/221",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "11": {
+    "numero": "11",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/149",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/227",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "57": {
+    "numero": "57",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/243",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  },
+  "6": {
+    "numero": "06",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "7": {
+    "numero": "07",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "115": {
+    "numero": "115",
+    "status_regionalizacao": "não regionalizável",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    },
+    "executado": {
+      "map_image": null,
+      "map_legenda": null,
+      "map_rodape": null
+    }
+  },
+  "100": {
+    "numero": "100",
+    "status_regionalizacao": "regionalizada",
+    "nota_regionalizacao": null,
+    "planejado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/196",
+      "map_legenda": "",
+      "map_rodape": ""
+    },
+    "executado": {
+      "map_image": "http://programademetas.prefeitura.sp.gov.br/backend/api/static/images/92",
+      "map_legenda": "",
+      "map_rodape": ""
+    }
+  }
+}

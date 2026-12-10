@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import type { CSSProperties } from 'react'
 import { useQuery } from '@tanstack/react-query'
-import { SlidersHorizontal, Target, CalendarCheck2, TrendingUp, CheckCircle2, CircleDollarSign, TreePine, Building2, HeartPulse, BriefcaseBusiness,
-} from 'lucide-react'
+import { SlidersHorizontal, Target, CircleDollarSign } from 'lucide-react'
 import type { MetaSummary } from '../api/metas.schemas'
 import { metasContent } from '../data/metas.content'
 import { sameName } from '../lib/metas.utils'
@@ -151,11 +150,66 @@ const axisDescriptions = [
   'Emprego, qualificação, negócios e economia criativa.',
   'Inovação, transparência e serviços públicos acessíveis.',
 ]
-const axisIcons = [TreePine, HeartPulse, BriefcaseBusiness, Building2]
+// Mapeamento explícito por NOME DO EIXO e pelo ID exato da Media Library.
+// Não depende da posição do eixo na lista, nem de busca aproximada por nomes.
+// Cultura não tinha ID na listagem enviada: somente aparece se encontrada no catálogo.
+type OfficialAxisIcon = { key: string; label: string; mediaId?: number }
+const OFFICIAL_AXIS_ICONS: Record<string, readonly OfficialAxisIcon[]> = {
+  universo_sp: [
+    { key: 'infra', label: 'Infraestrutura', mediaId: 16 },
+    { key: 'negocios', label: 'Negócios', mediaId: 28 },
+    { key: 'natureza', label: 'Natureza e ambiente', mediaId: 25 },
+    { key: 'inovacao', label: 'Inovação', mediaId: 19 },
+  ],
+  viver_sao_paulo: [
+    { key: 'cultura', label: 'Cultura' },
+    { key: 'emprego', label: 'Emprego', mediaId: 7 },
+    { key: 'economia', label: 'Economia criativa', mediaId: 1 },
+    { key: 'seguranca', label: 'Segurança', mediaId: 34 },
+    { key: 'social', label: 'Social', mediaId: 37 },
+    { key: 'transparencia', label: 'Transparência', mediaId: 40 },
+  ],
+  cidade_empreendedora: [
+    { key: 'educacao', label: 'Educação', mediaId: 4 },
+    { key: 'saude', label: 'Saúde', mediaId: 31 },
+    { key: 'gov_agil', label: 'Governo ágil', mediaId: 10 },
+  ],
+  capital_do_futuro: [
+    { key: 'habitacao', label: 'Habitação', mediaId: 13 },
+    { key: 'mobilidade', label: 'Mobilidade', mediaId: 23 },
+    { key: 'urbana', label: 'Urbanismo', mediaId: 43 },
+  ],
+}
+
+
+const mediaCatalogUrl = (import.meta.env.VITE_METAS_MEDIA_PUBLIC_URL as string | undefined)?.trim()
+  || '/backend/api/media/public'
+
+function cultureIconUrl(payload: unknown): string | null {
+  const icons = object(payload)?.icons
+  if (!Array.isArray(icons)) return null
+  for (const item of icons) {
+    const icon = object(item)
+    if (!icon || normalized(icon.name) !== 'pdm2528_icone_cultura_cheio') continue
+    if (icon.mime_type !== 'image/png') continue
+    const url = icon.url
+    if (typeof url === 'string' && /^\/backend\/api\/media\/\d+\/file$/.test(url)) return url
+  }
+  return null
+}
+
 const PREVIEW = {
   budgetTotal: 'R$ 57 bi', committed: 'R$ 48,8 bi', axisBudget: 'R$ 13 bi',
   more50: '125', reached: '27', progress: '89%', actions: '134',
   totalActions: '353', execution: '48%',
+}
+
+// Substitui a antiga grade de três colunas (número / ícone / descrição).
+// O estilo inline tem precedência sobre o CSS existente, inclusive no mobile.
+const MONITORING_STAT_LAYOUT: CSSProperties = {
+  width: '100%',
+  gridTemplateColumns: 'minmax(0, 45%) minmax(0, 1fr)',
+  columnGap: '12px',
 }
 
 interface Props { metas: MetaSummary[]; total: number }
@@ -175,7 +229,21 @@ export function OverviewPanel({ metas, total }: Props) {
   const sources = [data?.summary, data?.indicators, data?.budget]
   const financial = [data?.budget, data?.summary]
   const axis = metasContent.axes[axisIndex]
-  const AxisIcon = axisIcons[axisIndex]
+  // Os 15 ícones com ID oficial dispensam consulta ao catálogo.
+  // Consultamos o catálogo apenas para localizar Cultura, cujo ID não foi informado.
+  const { data: mediaCatalog } = useQuery({
+    queryKey: ['pdm-v2', 'media-library', 'cultura-cheio', mediaCatalogUrl],
+    queryFn: ({ signal }) => getOptional(mediaCatalogUrl, signal),
+    enabled: normalized(axis.name) === 'viver_sao_paulo',
+    staleTime: 30 * 60_000,
+    retry: 1,
+  })
+  const culturaUrl = cultureIconUrl(mediaCatalog)
+  const axisThemeImages = (OFFICIAL_AXIS_ICONS[normalized(axis.name)] ?? []).flatMap(({ key, label, mediaId }) => {
+    // Correspondência determinística: eixo nomeado + ID oficial do arquivo.
+    const url = mediaId !== undefined ? `/backend/api/media/${mediaId}/file` : culturaUrl
+    return url ? [{ key, label, url }] : []
+  })
   const countFromList = metas.filter(item => sameName(item.eixo.nome, axis.name)).length
   const countFromBudget = (() => {
     for (const source of [data?.budget, data?.summary]) {
@@ -235,7 +303,19 @@ export function OverviewPanel({ metas, total }: Props) {
                   onClick={() => setAxisIndex(i)} aria-pressed={axisIndex === i}>{item.name}</button>)}
               </div>
               <div className="pdm-dashboard__axis-detail" style={{ '--axis-color': axis.color } as CSSProperties}>
-                <div className="pdm-dashboard__axis-illustration" aria-hidden="true"><AxisIcon size={32} strokeWidth={2.2} /></div>
+                <div className="pdm-dashboard__axis-illustration flex-wrap gap-1.5" aria-label={`Temas de ${axis.name}`}>
+                  {axisThemeImages.map(({ key, label, url }) => (
+                    <img
+                      key={key}
+                      src={url}
+                      title={label}
+                      alt={label}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-7 w-7 shrink-0 object-contain"
+                    />
+                  ))}
+                </div>
                 <p className="pdm-dashboard__axis-description">{axisDescriptions[axisIndex]}</p>
                 <div className="pdm-dashboard__axis-bottom">
                     <p className='border-y-[#d8dbde] border-y border-solid py-1 px-1.5 uppercase font-light'><strong>{axisCount ?? '—'}</strong> metas</p>
@@ -258,12 +338,24 @@ export function OverviewPanel({ metas, total }: Props) {
         </header>
         <div className="pdm-dashboard__monitor-grid">
           <div className="pdm-dashboard__monitor-stats">
-            <div className="pdm-dashboard__stat"><strong>{more50.value}</strong><TrendingUp size={15} aria-hidden="true"/><span>Metas com mais de 50% de execução</span></div>
-            <div className="pdm-dashboard__stat"><strong>{progress.value}</strong><TrendingUp size={15} aria-hidden="true"/><span>Metas em progresso e/ou atingidas</span></div>
-            <div className="pdm-dashboard__stat"><strong>{actions.value}</strong><CheckCircle2 size={16} aria-hidden="true"/><span>Ações estratégicas concluídas <small>TOTAL: {totalActions.value}</small></span></div>
+            <div className="pdm-dashboard__stat" style={MONITORING_STAT_LAYOUT}>
+              <strong>{more50.value}</strong>
+              <span>Metas com mais de 50% de execução</span>
+            </div>
+            <div className="pdm-dashboard__stat" style={MONITORING_STAT_LAYOUT}>
+              <strong>{progress.value}</strong>
+              <span>Metas em progresso e/ou atingidas</span>
+            </div>
+            <div className="pdm-dashboard__stat" style={MONITORING_STAT_LAYOUT}>
+              <strong>{actions.value}</strong>
+              <span>Ações estratégicas concluídas <small>TOTAL: {totalActions.value}</small></span>
+            </div>
           </div>
           <div className="pdm-dashboard__monitor-right">
-            <div className="pdm-dashboard__reached"><strong>{reached.value}</strong><CalendarCheck2 size={21} aria-hidden="true"/><span>Metas atingidas</span></div>
+            <div className="pdm-dashboard__reached">
+              <strong>{reached.value}</strong>
+              <span>Metas atingidas</span>
+            </div>
                 <div className="pdm-dashboard__gauge">
                     <ExecutionGauge value={executionNumber} />
                     {execution.preview && (
