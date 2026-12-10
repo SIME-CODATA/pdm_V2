@@ -33,22 +33,9 @@ export function AxesSection() {
           {axes.subtitle}
         </p>
 
-        <div
-          role="group"
-          aria-label="Escolha um eixo do programa"
-          className="about-axes__tabs mt-6"
-        >
+        <div role="group" aria-label="Escolha um eixo do programa" className="about-axes__tabs mt-6">
           {axes.items.map((axis) => (
-            <button
-              key={axis.id}
-              id={`axis-tab-${axis.id}`}
-              type="button"
-              aria-pressed={selectedId === axis.id}
-              aria-controls="axis-panel"
-              onClick={() => setSelectedId(axis.id)}
-              className="about-axes__tab"
-              style={{ '--axis-color': axis.color } as CSSProperties}
-            >
+            <button key={axis.id} id={`axis-tab-${axis.id}`} type="button" aria-pressed={selectedId === axis.id} aria-controls="axis-panel" onClick={() => setSelectedId(axis.id)} className="about-axes__tab" style={{ '--axis-color': axis.color } as CSSProperties}>
               {axis.tabLabel}
             </button>
           ))}
@@ -59,27 +46,12 @@ export function AxesSection() {
         {axes.items.map((axis) => {
           const active = axis.id === selectedId
           return (
-            <div
-              key={axis.id}
-              className={`about-axes__item ${active ? 'about-axes__item--active' : ''}`}
-              style={{ '--axis-color': axis.color } as CSSProperties}
-            >
-              <button
-                type="button"
-                aria-label={`Exibir eixo ${axis.tabLabel}`}
-                aria-pressed={active}
-                onClick={() => setSelectedId(axis.id)}
-                className="about-axes__rail"
-              >
+            <div key={axis.id} className={`about-axes__item ${active ? 'about-axes__item--active' : ''}`} style={{ '--axis-color': axis.color } as CSSProperties}>
+              <button type="button" aria-label={`Exibir eixo ${axis.tabLabel}`} aria-pressed={active} onClick={() => setSelectedId(axis.id)} className="about-axes__rail"  >
                 <span className="sr-only">{axis.tabLabel}</span>
               </button>
               {active && (
-                <div
-                  id="axis-panel"
-                  role="region"
-                  aria-labelledby={`axis-tab-${axis.id}`}
-                  className="about-axes__panel about-page-width"
-                >
+                <div id="axis-panel" role="region" aria-labelledby={`axis-tab-${axis.id}`} className="about-axes__panel about-page-width">
                   <div className="flex flex-col justify-between gap-8">
                     <h3 className="font-display max-w-sm text-4xl leading-[1.12] text-white sm:text-5xl">
                       {activeAxis.headline}
@@ -97,10 +69,7 @@ export function AxesSection() {
                         {activeAxis.topics.map((item) => {
                           const Icon = icons[item.icon]
                           return (
-                            <li
-                              key={item.label}
-                              className="flex items-center gap-3 text-sm font-medium text-white/90 uppercase"
-                            >
+                            <li key={item.label} className="flex items-center gap-3 text-sm font-medium text-white/90 uppercase">
                               <Icon size={22} aria-hidden="true" />
                               {item.label}
                             </li>

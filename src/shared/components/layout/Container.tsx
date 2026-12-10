@@ -2,9 +2,9 @@ import type { ComponentPropsWithoutRef } from 'react'
 
 type ContainerProps = ComponentPropsWithoutRef<'div'>
 
-export function Container({ children, className = '', ...props }: ContainerProps) {
+export function Container({children, className = '', ...props}: ContainerProps) {
   return (
-    <div className={`px-gutter mx-auto w-full max-w-[1726px] sm:px-8 ${className}`} {...props}>
+    <div className={`mx-auto w-full max-w-content px-6 sm:px-8 ${className}`}  {...props}>
       {children}
     </div>
   )

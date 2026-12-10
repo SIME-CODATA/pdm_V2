@@ -3,7 +3,7 @@
  * O Vite identifica as imagens e o vídeo adicionados ao src/assets sem mudar imports.
  * Não cria URLs fictícias para arquivos que ainda não foram copiados.
  */
-import currentLogo from '@/assets/images/logo_navbar.svg'
+import currentLogo from '@/assets/images/logo_inicio.svg'
 import currentNewsImage from '@/assets/images/news_image.svg'
 import currentBackground from '@/assets/images/bg-defundo.svg'
 import currentHeroImage from '@/assets/images/fundo_home_secao_planejamento.svg'

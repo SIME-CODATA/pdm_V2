@@ -1,50 +1,332 @@
-.hero-section {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  background-color: var(--color-surface);
+/* Home / primeira dobra. Escopo exclusivo deste componente. */
+.pdm-hero {
+  --hero-purple: #29245f;
+  --hero-blue: #0079ab;
+  --hero-gutter: max(1.5rem, 12.2vw);
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  color: #fff;
+  background-color: #f5f5f5;
+  background-position: center bottom;
+  background-size: cover;
+  font-family: Roboto, Arial, sans-serif;
 }
 
-/* Conteúdo esquerdo */
-.hero-section__content {
+.pdm-hero__stage {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(25rem, 33.35vw, 37rem);
+  display: flex;
+  align-items: stretch;
+  background: #20252b;
+}
+
+.pdm-hero__background,
+.pdm-hero__video,
+.pdm-hero__overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.pdm-hero__background {
+  z-index: -3;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pdm-hero__video {
+  z-index: -2;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pdm-hero__video[hidden] { display: none; }
+
+.pdm-hero__video-toggle {
+  position: absolute;
+  z-index: 1;
+  top: 0.75rem;
+  left: var(--hero-gutter);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid rgb(255 255 255 / 65%);
+  border-radius: 50%;
+  background: rgb(0 0 0 / 45%);
+  color: #fff;
+  cursor: pointer;
+}
+
+.pdm-hero__video-toggle:hover { background: rgb(0 0 0 / 75%); }
+.pdm-hero__video-toggle:focus-visible {
+  outline: 2px solid #66c5d6;
+  outline-offset: 4px;
+}
+
+.pdm-hero__overlay {
+  z-index: -1;
+  background: linear-gradient(90deg, rgb(0 0 0 / 65%), rgb(0 0 0 / 48%));
+}
+
+.pdm-hero__content {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  justify-content: center;
-
-  min-width: 0;
-  padding: 3.5rem 1.5rem;
+  width: 55%;
+  padding: clamp(3rem, 7.2vw, 7rem) 1.5rem 1rem var(--hero-gutter);
+  box-sizing: border-box;
 }
 
-/* Painel de documentos */
-.hero-section__documents {
+.pdm-hero__title { margin: 0; }
+
+.pdm-hero__logo {
+  display: block;
+  width: clamp(13rem, 20.4vw, 22rem);
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.pdm-hero__subtitle {
+  margin: clamp(1rem, 1.5vw, 1.6rem) 0 0;
+  font-size: clamp(1.45rem, 2.38vw, 2.65rem);
+  line-height: 1.12;
+  font-weight: 300;
+  letter-spacing: -0.015em;
+}
+
+.pdm-hero__documents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: clamp(1.1rem, 1.85vw, 2rem);
+}
+
+.pdm-hero__document {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 9.4rem;
+  min-height: 2.2rem;
+  padding: 0.55rem 0.85rem;
+  border: 0;
+  border-radius: 0.2rem;
+  background: var(--hero-blue);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 160ms ease;
+}
+
+.pdm-hero__document svg, .pdm-hero__more svg { flex-shrink: 0; }
+.pdm-hero__document:not(:disabled):hover { background: #00628d; }
+.pdm-hero__document:disabled { cursor: not-allowed; opacity: 0.78; }
+.pdm-hero__document:focus-visible, .pdm-hero__more:focus-visible {
+  outline: 2px solid #66c5d6;
+  outline-offset: 4px;
+}
+
+.pdm-hero__highlights-title {
+  margin: auto 0 0;
+  padding-top: 2rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.pdm-hero__book {
+  position: absolute;
+  z-index: 2;
+  top: clamp(1rem, 1.9vw, 2rem);
+  right: 2.7%;
+  bottom: 0.25rem;
+  width: 42%;
+  pointer-events: none;
+}
+
+.pdm-hero__book img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center top;
+}
+
+.pdm-hero__band {
+  position: relative;
+  background-color: var(--hero-purple);
+  padding: clamp(1.4rem, 2vw, 2rem) 0;
+}
+
+.pdm-hero__highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: calc(55% - var(--hero-gutter));
+  margin: 0 0 0 var(--hero-gutter);
+  padding: 0;
+  list-style: none;
+}
+
+.pdm-hero__highlight {
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
-
-  min-width: 0;
-  padding: 2.5rem clamp(1.5rem, 4vw, 3rem);
-
-  background-color: var(--color-home-documents);
-  border-radius: 1.75rem 0 0 1.75rem;
+  gap: 0.8rem;
+  min-height: 4.55rem;
+  padding: 0 0.65rem;
+  border-left: 1px solid rgb(255 255 255 / 45%);
+  text-align: center;
 }
 
-/* Desktop */
-@media (min-width: 64rem) {
-  .hero-section {
-    min-height: 28rem;
+.pdm-hero__highlight:last-child { border-right: 1px solid rgb(255 255 255 / 45%); }
+.pdm-hero__highlight span {
+  max-width: 10rem;
+  font-size: clamp(0.68rem, 0.95vw, 0.95rem);
+  font-weight: 500;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
 
-    grid-template-columns:
-      minmax(0, 1fr)
-      clamp(24rem, 33.333vw, 32rem);
+.pdm-hero__footer {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 1rem;
+}
+
+.pdm-hero__more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transform: translateY(-25%);
+  min-height: 2.15rem;
+  padding: 0.5rem 1.15rem;
+  border-radius: 0.15rem;
+  background: #eef1f3;
+  color: var(--hero-purple);
+  box-shadow: 0 2px 4px rgb(0 0 0 / 24%);
+  font-family: var(--font-display, 'Roboto Condensed', Roboto, Arial, sans-serif);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 160ms ease;
+}
+
+.pdm-hero__more:hover { background: #fff; }
+
+/* Tablet e celular: o livro passa ao fluxo normal, sem cobrir textos. */
+@media (max-width: 900px) {
+  .pdm-hero { --hero-gutter: clamp(1.25rem, 6vw, 3.5rem); }
+  .pdm-hero__stage { min-height: 0; }
+  .pdm-hero__content {
+    width: 100%;
+    align-items: center;
+    padding: 3rem var(--hero-gutter) 1.5rem;
+    text-align: center;
+  }
+  .pdm-hero__logo { width: clamp(13rem, 40vw, 19rem); }
+  .pdm-hero__subtitle { max-width: 28rem; }
+  .pdm-hero__documents { justify-content: center; }
+  .pdm-hero__highlights-title { margin-top: 0.25rem; }
+  .pdm-hero__book {
+    position: relative;
+    inset: auto;
+    width: min(70%, 22rem);
+    margin: 0.75rem auto;
+  }
+  .pdm-hero__book img { height: auto; }
+  .pdm-hero__highlights {
+    width: auto;
+    margin-inline: var(--hero-gutter);
+  }
+  .pdm-hero__highlight span { font-size: 0.75rem; }
+  .pdm-hero__footer { min-height: 3.5rem; }
+}
+
+@media (max-width: 400px) {
+  .pdm-hero__desktop-break { display: none; }
+  .pdm-hero__documents { width: 100%; }
+  .pdm-hero__document { width: 100%; min-height: 2.75rem; }
+  .pdm-hero__highlights { margin-inline: 0.5rem; }
+  .pdm-hero__highlight { padding-inline: 0.3rem; }
+  .pdm-hero__highlight span { font-size: 0.65rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pdm-hero__document, .pdm-hero__more { transition: none; }
+}
+/* ==========================================
+   Transição entre o Hero e a carta do prefeito
+========================================== */
+
+.pdm-hero {
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  overflow: visible;
+}
+
+/* Faixa roxa */
+.pdm-hero__band {
+  position: relative;
+  z-index: 1;
+}
+
+/* Livro sobreposto à próxima seção */
+.pdm-hero__book {
+  z-index: 3;
+}
+
+/* Remove o espaço vazio abaixo da faixa roxa */
+.pdm-hero__footer {
+  position: relative;
+  z-index: 4;
+  height: 0;
+  min-height: 0;
+  padding: 0 1rem;
+  overflow: visible;
+}
+
+/* Botão centralizado entre as duas seções */
+.pdm-hero__more {
+  position: relative;
+  z-index: 5;
+  transform: translateY(-50%);
+}
+
+/* Mantém o livro avançando sobre a seção seguinte */
+@media (min-width: 901px) {
+  .pdm-hero__book {
+    bottom: calc(0.25rem - clamp(4.5rem, 6.4vw, 7rem));
+  }
+}
+
+/* Preserva o comportamento responsivo */
+@media (max-width: 900px) {
+  .pdm-hero__book {
+    position: relative;
+    inset: auto;
   }
 
-  .hero-section__content {
-    padding-left: clamp(2rem, 9.5vw, 11.25rem);
-    padding-right: 2.5rem;
-  }
-
-  .hero-section__documents {
-    align-self: center;
-    min-height: 19.5rem;
+  .pdm-hero__footer {
+    height: 0;
+    min-height: 0;
   }
 }

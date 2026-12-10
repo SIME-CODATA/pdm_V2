@@ -1,6 +1,19 @@
-/* Tokens locais da página. Não modificam o grid global do body. */
+/* Página livre para faixas e elementos full-width. Só os conteúdos
+   marcados com about-page-width seguem a largura e os gutters globais. */
+.about-page {
+  --about-content-width: var(--container-content, 1350px);
+  --about-gutter: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .about-page {
+    --about-gutter: 2rem;
+  }
+}
+
 .about-page-width {
-  width: min(calc(100% - 3rem), 75rem);
+  width: calc(min(100%, var(--about-content-width)) - 2 * var(--about-gutter));
+  min-width: 0;
   margin-inline: auto;
 }
 
@@ -35,9 +48,6 @@
 }
 
 @media (max-width: 767px) {
-  .about-page-width {
-    width: min(calc(100% - 2rem), 75rem);
-  }
   .about-edge-tag {
     position: relative;
     top: auto;
