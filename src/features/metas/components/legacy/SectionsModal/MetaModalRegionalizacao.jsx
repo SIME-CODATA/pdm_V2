@@ -1,99 +1,104 @@
-import { useState } from "react";
+import { useState } from 'react'
 
-function normalize(s) {
-    return (s || "")
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .toLowerCase()
-        .trim();
+function normalize(value) {
+  return String(value ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim()
 }
 
-function ToggleMapa({ checked, onChange, color = "#CEFA05" }) {
-    return (
-        <label className="relative inline-flex items-center cursor-pointer">
-            <input type="checkbox" className="sr-only peer" checked={checked} onChange={(e) => onChange(e.target.checked)} />
-            <div className="w-10 h-6 lg:w-16 lg:h-8 rounded-full duration-300 " style={{ boxShadow: `0px 0px 17px 3px color-mix(in srgb, ${color}, black 40%) inset`, lineHeight: 1 }}></div>
-            <span className="w-4 h-4 absolute top-1 lg:left-1 lg:h-6 lg:w-6 rounded-full duration-300 peer-checked:translate-x-5 lg:peer-checked:translate-x-8 peer-hover:scale-95" style={{ backgroundColor: "white", }} />
-        </label>
-    );
+function ToggleMapa({ checked, onChange, color }) {
+  return (
+    <label className="relative inline-flex cursor-pointer items-center">
+      <input
+        type="checkbox"
+        className="peer sr-only"
+        checked={checked}
+        onChange={(event) => onChange(event.target.checked)}
+        aria-label="Exibir mapa executado em vez do planejado"
+      />
+      <span
+        className="h-6 w-10 rounded-full duration-300 lg:h-8 lg:w-16"
+        style={{ boxShadow: `0 0 17px 3px color-mix(in srgb, ${color}, black 40%) inset` }}
+        aria-hidden="true"
+      />
+      <span
+        className="pointer-events-none absolute left-1 top-1 h-4 w-4 rounded-full bg-white duration-300 peer-checked:translate-x-4 lg:h-6 lg:w-6 lg:peer-checked:translate-x-8"
+        aria-hidden="true"
+      />
+    </label>
+  )
 }
 
 export default function MetaModalRegionalizacao({ meta }) {
-    const [isExecutada, setIsExecutada] = useState(true);
-    const card = meta?.card;
-    const corPrincipal = card?.eixo_cor_principal || "#16A34A";
-    const metamap = card?.regionalizacao_metamap || {};
-    const planejado = card?.regionalizacao_planejado || {};
-    const executado = card?.regionalizacao_executado || {};
+  const [isExecutada, setIsExecutada] = useState(true)
+  const [failedImage, setFailedImage] = useState(null)
+  const card = meta?.card
+  const color = card?.eixo_cor_principal || '#16A34A'
+  const metamap = card?.regionalizacao_metamap || {}
+  const planned = card?.regionalizacao_planejado || {}
+  const executed = card?.regionalizacao_executado || {}
 
-    if (!metamap.status_regionalizacao) return null;
+  const status = metamap.status_regionalizacao
+  if (!status || normalize(status) === 'nao regionalizavel') return null
 
-    const status = normalize(metamap.status_regionalizacao);
-    const isNaoRegionalizavel = status === "nao regionalizavel";
-    const nota = metamap.nota_regionalizacao || null;
+  const selected = isExecutada ? executed : planned
+  const imageUrl = selected.map_image
+  const activeUrl = typeof imageUrl === 'string' && /^https?:\/\//i.test(imageUrl)
+    ? imageUrl
+    : null
+  const canShowImage = activeUrl && activeUrl !== failedImage
 
-    const urlPlanejada = planejado.map_image;
-    const urlExecutada = executado.map_image;
+  const caption = selected.map_legenda
+  const footnote = selected.map_rodape
 
-    const legenda = isExecutada ? executado.map_legenda : planejado.map_legenda;
+  return (
+    <section className="flex w-full flex-col gap-4 bg-white px-4 py-6" aria-label="Regionalização da meta">
+      <div className="h-0.5 w-full" style={{ backgroundColor: color }} />
+      <h3
+        className="text-xl font-semibold uppercase tracking-wide lg:text-4xl"
+        style={{ color }}
+      >
+        Regionalização
+      </h3>
 
-    const showToggle = !isNaoRegionalizavel;
-    const imageCandidate = isExecutada ? urlExecutada : urlPlanejada;
-    const activeUrl = typeof imageCandidate === "string" && /^https?:\/\//.test(imageCandidate) ? imageCandidate : null;
+      <div className="text-sm text-gray-700">
+        <p className="font-bold capitalize">{status}</p>
+        {metamap.nota_regionalizacao && (
+          <p className="mt-2 whitespace-pre-line">{metamap.nota_regionalizacao}</p>
+        )}
+      </div>
 
-    return (
-        <div className="w-full bg-white flex flex-col gap-2 lg:gap-5">
-            <span className="block w-full h-0.5" style={{ background: corPrincipal }} />
-            <div className="flex items-center justify-between px-2 pt-3">
-                <h3 className="text-base font-semibold uppercase tracking-wide pl-3 lg:text-4xl" style={{ color: corPrincipal }}>
-                    Regionalização
-                </h3>
-            </div>
-
-            <div className="px-2 pt-3">
-                <p className="font-bold text-sm capitalize text-gray-700">
-                    {metamap.status_regionalizacao}
-                </p>
-                {nota ? (
-                    <p className="font-semibold text-sm text-gray-700 mt-2">{nota}</p>
-                ) : null}
-            </div>
-
-            {!isNaoRegionalizavel ? (
-                <div className="flex flex-col justify-center items-center w-full mt-4">
-                    <div className="flex flex-col items-end justify-center w-full lg:items-start">
-                        {/* TOGGLE */}
-                        <div className="flex items-center justify-center gap-3 px-6 py-2 rounded-t-xl text-white font-bold text-xs uppercase shadow-sm z-10 relative right-4 lg:left-15" style={{ backgroundColor: corPrincipal }}>
-                            <span className={`transition-opacity duration-300 ${!isExecutada ? 'opacity-100' : 'opacity-50'}`}>
-                                <p className="text-[7px] md:text-xs uppercase">Planejada</p>
-                            </span>
-                            {showToggle ? (
-                                <ToggleMapa checked={isExecutada} onChange={setIsExecutada} color={corPrincipal} />
-                            ) : null}
-                            <span className={`transition-opacity duration-300 ${isExecutada ? 'opacity-100' : 'opacity-50'}`}>
-                                <p className="text-[7px] md:text-xs uppercase">Executada</p>
-                            </span>
-                        </div>
-                        <div className="w-full relative -mt-[1px] lg:rounded-[49px] rounded-2xl shadow-[inset_0_0_15px_2px_#0000004a] overflow-hidden bg-gray-50">
-                            {activeUrl ? (
-                                <><img src={activeUrl} alt={`Mapa de regionalização ${isExecutada ? "executada" : "planejada"}`} className="w-full h-auto object-contain" loading="lazy" onError={(event) => { event.currentTarget.style.display = "none"; event.currentTarget.nextElementSibling?.classList.remove("hidden"); }} /><div className="hidden w-full h-60 flex-col items-center justify-center text-gray-500"><span>Em manutenção</span></div></>
-                            ) : (
-                            <div className="w-full h-60 flex flex-col items-center justify-center text-gray-400">
-                                <i className="fa-regular fa-image text-4xl mb-2"></i>
-                                <span className="font-medium text-sm uppercase tracking-wider">Em manutenção</span>
-                            </div>
-)}
-                        </div>
-                    </div>
-                </div>
-            ) : null}
-            {legenda ? (
-                <div className="px-2 pt-3">
-                    <figcaption className="text-xs text-center underline text-gray-700">
-                        {legenda}
-                    </figcaption>
-                </div>
-            ) : null}
+      <div className="w-full min-w-0">
+        <div
+          className="mx-auto flex w-fit max-w-full items-center justify-center gap-2 rounded-t-xl px-3 py-2 text-xs font-bold uppercase text-white sm:gap-3 sm:px-6"
+          style={{ backgroundColor: color }}
+        >
+          <span className={isExecutada ? 'opacity-60' : 'opacity-100'}>Planejada</span>
+          <ToggleMapa checked={isExecutada} onChange={setIsExecutada} color={color} />
+          <span className={isExecutada ? 'opacity-100' : 'opacity-60'}>Executada</span>
         </div>
-    );
+
+        <div className="flex min-h-60 w-full items-center justify-center overflow-hidden rounded-2xl bg-gray-50 lg:rounded-3xl">
+          {canShowImage ? (
+            <img
+              key={activeUrl}
+              src={activeUrl}
+              alt={`Mapa da regionalização ${isExecutada ? 'executada' : 'planejada'} da meta ${card?.numero ?? ''}`}
+              className="block h-auto max-h-[75vh] w-full object-contain"
+              loading="lazy"
+              onError={() => setFailedImage(activeUrl)}
+            />
+          ) : (
+            <p className="px-4 py-12 text-center text-sm font-medium text-gray-500" role="status">
+              Mapa indisponível no momento.
+            </p>
+          )}
+        </div>
+        {caption && <p className="mt-3 text-center text-xs text-gray-700">{caption}</p>}
+        {footnote && <p className="mt-2 whitespace-pre-line text-xs text-gray-600">{footnote}</p>}
+      </div>
+    </section>
+  )
 }

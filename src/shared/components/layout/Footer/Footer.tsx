@@ -1,103 +1,130 @@
 import { Container } from '@/shared/components/layout/Container'
-import { footerContent } from './footer.content'
-interface FooterLogoProps {
-  src: string
-  alt: string
-  className?: string
-}
+import streetsBackground from '@/assets/images/Ruas_02_cinza.svg'
 
-function FooterLogo({ src, alt, className = '' }: FooterLogoProps) {
-  return (
-    <img
-      src={src}
-      alt={alt}
-      loading="lazy"
-      className={`block h-auto max-w-full object-contain object-left ${className}`}
-    />
-  )
-}
+import prefeituraLogo from '@/assets/images/logo_PrefSP_sem fundo_horizontal_preto_monocromático.png'
+import simeLogo from '@/assets/images/SEPLAN_SIME_Logo_PB-POSITIVO.png'
+import cpmaLogo from '@/assets/images/SEPLAN_SIME_CPMA_Sigla_PB-POSITIVA.png'
+import codataLogo from '@/assets/images/SEPLAN_SIME_CODATA_Sigla_PB-POSITIVA.png'
+
+import facebookIcon from '@/assets/icons/facebook.svg'
+import instagramIcon from '@/assets/icons/instagram.svg'
+import ttIcon from '@/assets/icons/tt.svg'
+import youtubeIcon from '@/assets/icons/youtube.svg'
+
+import '../../../../styles/Footer.css'
+
+const socialLinks = [
+  {
+    id: 'facebook',
+    href: 'https://www.facebook.com/prefsp/',
+    label: 'Facebook da Prefeitura de São Paulo',
+    icon: facebookIcon,
+  },
+  {
+    id: 'x',
+    href: 'https://x.com/prefsp',
+    label: 'X da Prefeitura de São Paulo',
+    icon: ttIcon,
+  },
+  {
+    id: 'instagram',
+    href: 'https://www.instagram.com/prefsp/',
+    label: 'Instagram da Prefeitura de São Paulo',
+    icon: instagramIcon,
+  },
+  {
+    id: 'youtube',
+    href: 'https://www.youtube.com/@PrefeituraSaoPaulo',
+    label: 'YouTube da Prefeitura de São Paulo',
+    icon: youtubeIcon,
+  },
+] as const
 
 export function Footer() {
-  const { signature, logos, social, institutional } = footerContent
-
   return (
-    <footer className="w-full bg-white text-black">
-      {/* Assinatura institucional */}
-      <div className="border-y border-neutral-500">
-        <Container className="py-2">
-          <p className="text-center text-[11px] font-bold uppercase sm:text-left">{signature}</p>
+    <footer
+      className="pdm-footer"
+      style={{ backgroundImage: `url(${streetsBackground})` }}
+    >
+      <div className="pdm-footer__topline">
+        <Container>
+          <p className="pdm-footer__toptext">
+            Prefeitura de SP: Aqui o trabalho não para
+          </p>
         </Container>
       </div>
 
-      {/* Conteúdo do rodapé */}
-      <Container className="py-8 sm:py-10">
-        <div className="grid grid-cols-2 items-start gap-x-6 gap-y-8 sm:grid-cols-3 xl:grid-cols-[1.45fr_1fr_0.75fr_1fr_1fr_1.55fr] xl:gap-x-6">
-          {/* Prefeitura */}
-          <div className="col-span-2 sm:col-span-1 lg:w-52">
-            <FooterLogo
-              src={logos.prefeitura.src}
-              alt={logos.prefeitura.alt}
-              className="max-h-15 max-w-40"
-            />
-          </div>
+      <Container>
+        <div className="pdm-footer__content">
+          {/* BLOCO ESQUERDO */}
+          <div className="pdm-footer__left">
+            <div className="pdm-footer__brand-row">
+              <img
+                src={prefeituraLogo}
+                alt="Prefeitura de São Paulo"
+                className="pdm-footer__pref-logo"
+              />
 
-          {/* Redes sociais */}
-          <div
-            role="group"
-            aria-label="Redes sociais"
-            className="flex flex-wrap items-center gap-2"
-          >
-            {social.map(({ label, iconUrl }) => (
-              <span
-                key={label}
-                title={label}
-                className="inline-flex size-6 items-center justify-center"
+              <nav
+                className="pdm-footer__social"
+                aria-label="Redes sociais da Prefeitura de São Paulo"
               >
-                <img
-                  src={iconUrl}
-                  alt={label}
-                  className="size-full object-contain"
-                  loading="lazy"
-                />
-              </span>
-            ))}
+                {socialLinks.map(({ id, href, label, icon }) => (
+                  <a
+                    key={id}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    className="pdm-footer__social-link"
+                  >
+                    <img src={icon} alt="" aria-hidden="true" />
+                  </a>
+                ))}
+              </nav>
+            </div>
           </div>
 
-          {/* SIME */}
-          <div>
-            <FooterLogo src={logos.sime.src} alt={logos.sime.alt} className="max-h-14 max-w-35" />
-          </div>
-
-          {/* CPMA */}
-          <div>
-            <FooterLogo src={logos.cpma.src} alt={logos.cpma.alt} className="max-h-14 max-w-35" />
-          </div>
-
-          {/* CODATA */}
-          <div>
-            <FooterLogo
-              src={logos.codata.src}
-              alt={logos.codata.alt}
-              className="max-h-14 max-w-35"
-            />
-          </div>
-
-          {/* Informações institucionais */}
-          <div className="col-span-2 sm:col-span-3 xl:col-span-1">
-            <p className="max-w-60 text-xs leading-snug">
-              <span className="font-black">{institutional.description}</span>
-              <br />
-              {institutional.department}
+          {/* TEXTO CENTRAL */}
+          <div className="pdm-footer__middle">
+            <p> O Programa de Metas é elaborado pela SIME. <br/> Secretaria de Informações e  <br/> Monitoramento Estratégicos. <br/>
+              <a href="https://prefeitura.sp.gov.br/web/seplan/w/sime" target="_blank" rel="noopener noreferrer" >
+                Acesse o site para mais informações.
+              </a>
             </p>
+          </div>
 
-            <a
-              href={institutional.websiteUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-primary focus-visible:outline-primary mt-1 inline-block max-w-60 text-xs leading-snug text-black underline underline-offset-2 transition-colors hover:underline focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2"
-            >
-              {institutional.websiteLabel}
-            </a>
+          {/* BLOCO DIREITO */}
+          <div className="pdm-footer__right">
+            <div className="pdm-footer__org">
+              <img
+                src={simeLogo}
+                alt="SIME"
+                className="pdm-footer__org-logo pdm-footer__org-logo--sime"
+              />
+            </div>
+
+            <div className="pdm-footer__org">
+              <img
+                src={cpmaLogo}
+                alt="CPMA"
+                className="pdm-footer__org-logo"
+              />
+              <p className="pdm-footer__org-text relative right-0">
+                Coordenadoria de planejamento e monitoramento e avaliação
+              </p>
+            </div>
+
+            <div className="pdm-footer__org">
+              <img
+                src={codataLogo}
+                alt="CODATA"
+                className="pdm-footer__org-logo"
+              />
+              <p className="pdm-footer__org-text">
+                Coordenadoria de tecnologia e dados
+              </p>
+            </div>
           </div>
         </div>
       </Container>

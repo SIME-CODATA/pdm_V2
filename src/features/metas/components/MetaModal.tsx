@@ -4,6 +4,7 @@ import { createPortal } from 'react-dom'
 import type { MetaDetail, MetaSummary } from '../api/metas.schemas'
 import { useMeta } from '../hooks/useMetas'
 import OriginalMetaModal from './legacy/MetaModal.jsx'
+import legacyRegionalizacao from '../data/metas.regionalizacao.snapshot.json'
 import './MetaModalFullscreen.css'
 
 type LegacyAction = {
@@ -32,6 +33,49 @@ function legacyActions(detail: MetaDetail): LegacyAction[] {
   })
 }
 
+type LegacyRegionalizacao = {
+  status_regionalizacao: string | null
+  nota_regionalizacao: string | null
+  planejado: { map_image: string | null; map_legenda: string | null; map_rodape: string | null }
+  executado: { map_image: string | null; map_legenda: string | null; map_rodape: string | null }
+}
+
+// Usamos apenas a regionalização do snapshot da API antiga.
+// O restante da ficha continua vindo da API atual.
+function oldRegionalizacao(numero: string): LegacyRegionalizacao | null {
+  const key = String(Number(numero))
+  if (!Number.isFinite(Number(numero))) return null
+  const rows = legacyRegionalizacao as Record<string, LegacyRegionalizacao>
+  return rows[key] ?? null
+}
+
+// A API antiga devolve imagens HTTP. Em páginas HTTPS, isso causa mixed content.
+
+function secureMapUrl(value: string | null | undefined): string | null {
+  if (!value?.trim()) return null
+
+  try {
+    const url = new URL(value)
+
+    if (url.protocol !== 'https:' && url.protocol !== 'http:') {
+      return null
+    }
+
+    if (url.hostname === 'programademetas.prefeitura.sp.gov.br') {
+      url.protocol = 'https:'
+      url.pathname = url.pathname.replace(
+        /^\/api\/static\/images\//,
+        '/backend/api/static/images/',
+      )
+    }
+
+    return url.toString()
+  } catch {
+    return null
+  }
+}
+
+
 function toLegacyData(summary: MetaSummary, detail: MetaDetail) {
   const monitor = detail.monitoramento && typeof detail.monitoramento === 'object'
     ? detail.monitoramento
@@ -40,6 +84,7 @@ function toLegacyData(summary: MetaSummary, detail: MetaDetail) {
   const blocks = detail.regionalizacao?.blocos ?? []
   const planned = blocks.find(b => /planej|planned/i.test(`${b.chave ?? ''} ${b.titulo ?? ''}`)) ?? blocks[0]
   const executed = blocks.find(b => /execut|executed/i.test(`${b.chave ?? ''} ${b.titulo ?? ''}`)) ?? blocks[1]
+  const oldMap = oldRegionalizacao(summary.numero)
   const regionalized = summary.regionalizada
   const resultList = (monitor?.resultados_apurados ?? []).map(r => ({
     mes: r.mes ?? '',
@@ -67,16 +112,19 @@ function toLegacyData(summary: MetaSummary, detail: MetaDetail) {
       indicador: { valor: monitor?.indicador || '' },
       evolucao: monitor?.evolucao || '',
       regionalizacao_metamap: {
-        status_regionalizacao: regionalized ? 'Regionalizável' : 'Não regionalizável',
-        nota_regionalizacao: detail.regionalizacao?.nota ?? '',
+        status_regionalizacao: oldMap?.status_regionalizacao
+          ?? (regionalized ? 'Regionalizada' : 'Não regionalizável'),
+        nota_regionalizacao: oldMap?.nota_regionalizacao ?? detail.regionalizacao?.nota ?? '',
       },
       regionalizacao_planejado: {
-        map_image: planned?.imagem || null,
-        map_legenda: planned?.rodape || planned?.texto || '',
+        map_image: secureMapUrl(oldMap?.planejado?.map_image ?? planned?.imagem),
+        map_legenda: oldMap?.planejado?.map_legenda || planned?.texto || '',
+        map_rodape: oldMap?.planejado?.map_rodape || planned?.rodape || '',
       },
       regionalizacao_executado: {
-        map_image: executed?.imagem || null,
-        map_legenda: executed?.rodape || executed?.texto || '',
+        map_image: secureMapUrl(oldMap?.executado?.map_image ?? executed?.imagem),
+        map_legenda: oldMap?.executado?.map_legenda || executed?.texto || '',
+        map_rodape: oldMap?.executado?.map_rodape || executed?.rodape || '',
       },
     },
   }

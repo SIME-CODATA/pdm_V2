@@ -34,16 +34,20 @@
 }
 .about-axes__item {
   position: relative;
-  flex: 0 0 clamp(12px, 1.8vw, 30px);
+  min-width: 0;
+  flex: 0 0 clamp(12px, 5.8vw, 60px);
   background: var(--axis-color);
   opacity: 0.85;
+
   transition:
-    flex 550ms cubic-bezier(0.2, 0.9, 0.3, 1),
+    flex-grow 550ms cubic-bezier(0.2, 0.9, 0.3, 1),
     opacity 200ms;
 }
+
 .about-axes__item--active {
-  flex: 1 1 auto;
+  flex-grow: 1;
   opacity: 1;
+  z-index: 1;
   border-radius: 0 0 24px 0;
 }
 .about-axes__rail {
@@ -63,6 +67,7 @@
   padding-block: 2.4rem;
   color: white;
   animation: axis-content-enter 450ms ease;
+  margin: 0 12rem;
 }
 @keyframes axis-content-enter {
   from {
@@ -95,4 +100,26 @@
   .about-axes__tab {
     font-size: 1rem;
   }
+}
+/* Mantém o eixo ativo acima dos demais */
+.about-axes__item--active {
+  z-index: 1;
+  border-radius: 0 0 24px 0;
+}
+
+/* Estende a cor do próximo eixo por trás da curva */
+.about-axes__item--active + .about-axes__item::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: -24px;
+  width: 24px;
+  height: 24px;
+  background: var(--axis-color);
+  pointer-events: none;
+}
+
+/* O último eixo não possui outro painel à direita */
+.about-axes__item--active:last-child {
+  border-bottom-right-radius: 0;
 }
