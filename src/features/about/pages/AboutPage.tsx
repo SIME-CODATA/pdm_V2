@@ -7,7 +7,7 @@ import { HistorySection } from '../sections/HistorySection'
 
 export function AboutPage() {
   return (
-    <div className="min-w-0">
+    <div className="about-page w-full min-w-0">
       <TopicsSection />
       <AxesSection />
       <ConstructionSection />

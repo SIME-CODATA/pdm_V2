@@ -1,6 +1,6 @@
 .about-construction__feature {
   position: relative;
-  min-height: 420px;
+  height: 420px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
@@ -23,7 +23,7 @@
   transform: rotate(-10deg);
   filter: drop-shadow(0 9px 6px rgb(0 0 0 / 0.22));
   position: relative;
-  bottom: 0;
+  bottom: 100px;
 }
 .about-construction__cover img {
   width: 100%;

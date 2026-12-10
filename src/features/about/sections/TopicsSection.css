@@ -1,6 +1,10 @@
 .about-topics__layout {
   display: grid;
-  grid-template-columns: minmax(1rem, 1fr) minmax(0, 75rem) minmax(1rem, 1fr);
+  /* O painel central acompanha os textos; a galeria continua em 1 / -1. */
+  grid-template-columns:
+    minmax(var(--about-gutter), 1fr)
+    minmax(0, calc(var(--about-content-width) - 2 * var(--about-gutter)))
+    minmax(var(--about-gutter), 1fr);
   grid-template-rows: auto auto 2.5rem;
 }
 .about-topics__background {
@@ -126,7 +130,7 @@
 }
 @media (max-width: 767px) {
   .about-topics__layout {
-    grid-template-columns: 1rem minmax(0, 1fr) 1rem;
+    grid-template-columns: var(--about-gutter) minmax(0, 1fr) var(--about-gutter);
     grid-template-rows: auto auto auto 1.5rem;
   }
   .about-topics__background {
