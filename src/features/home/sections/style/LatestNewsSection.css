@@ -1,0 +1,184 @@
+/* Home / Destaques na mídia. Classes isoladas das outras seções. */
+.pdm-news {
+  --news-purple: #29245f;
+  position: relative;
+  z-index: 0;
+  background-color: #fff;
+  background-position: left center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: clamp(4.25rem, 7vw, 6.5rem) 0 clamp(3.5rem, 6vw, 6rem);
+  color: var(--news-purple);
+  font-family: Roboto, Arial, sans-serif;
+}
+
+.pdm-news__heading,
+.pdm-news__title {
+  font-family: 'Bebas Neue', 'Bebas', 'Arial Narrow', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.pdm-news__heading {
+  margin: 0 0 clamp(1.15rem, 2vw, 1.7rem);
+  color: #60bbca;
+  font-size: clamp(1.8rem, 2.5vw, 2.65rem);
+  line-height: 1.1;
+}
+
+.pdm-news__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 61fr) minmax(0, 39fr);
+  align-items: center;
+  isolation: isolate;
+}
+
+.pdm-news__photo {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 1.88;
+  overflow: hidden;
+  border-radius: 0.4rem;
+  background: #e7eef1;
+}
+
+.pdm-news__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pdm-news__card {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: clamp(15.5rem, 21vw, 23rem);
+  margin-left: clamp(-2rem, -2vw, -1rem);
+  padding: clamp(1rem, 1.6vw, 1.6rem);
+  padding-bottom: 1.15rem;
+  overflow: hidden;
+  border-radius: 0.4rem;
+  background: #edf2f4;
+}
+
+.pdm-news__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.pdm-news__title {
+  margin: 0;
+  font-size: clamp(1.4rem, 2vw, 2.1rem);
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+
+.pdm-news__summary {
+  margin: clamp(1rem, 2.2vw, 2rem) 0 0;
+  font-size: clamp(0.85rem, 1vw, 1rem);
+  line-height: 1.35;
+}
+
+.pdm-news__info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding-top: 1.3rem;
+  font-size: 0.875rem;
+}
+
+.pdm-news__read {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--news-purple);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pdm-news__controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+.pdm-news__counter { font-size: 0.75rem; color: #56536e; }
+.pdm-news__actions { display: flex; align-items: center; gap: 0.4rem; }
+
+.pdm-news__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--news-purple);
+  cursor: pointer;
+}
+
+.pdm-news__button:hover { background: #dce5e9; }
+.pdm-news__button--next { background: var(--news-purple); color: #fff; }
+.pdm-news__button--next:hover { background: #3b3679; }
+.pdm-news__button:focus-visible,
+.pdm-news__read:focus-visible { outline: 2px solid var(--news-purple); outline-offset: 3px; }
+
+/* Somente uma linha na borda inferior; sem glow, sombra ou rotação. */
+.pdm-news__progress {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: transparent;
+  pointer-events: none;
+}
+
+.pdm-news__progress-fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--news-purple);
+  transform: scaleX(0);
+  transform-origin: left center;
+  animation: pdm-news-progress 12s linear forwards;
+}
+
+@keyframes pdm-news-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (max-width: 900px) {
+  .pdm-news__layout { grid-template-columns: minmax(0, 1fr); }
+  .pdm-news__photo { aspect-ratio: 1.8; }
+  .pdm-news__card {
+    width: calc(100% - 1.25rem);
+    min-height: 17rem;
+    margin: -1.25rem auto 0;
+    padding: 1.25rem 1rem 1rem;
+  }
+}
+
+@media (pointer: coarse) {
+  .pdm-news__button { width: 2.75rem; height: 2.75rem; }
+}
+
+@media (max-width: 380px) {
+  .pdm-news__card { width: 100%; margin-top: -0.5rem; }
+  .pdm-news__title { font-size: 1.4rem; }
+}

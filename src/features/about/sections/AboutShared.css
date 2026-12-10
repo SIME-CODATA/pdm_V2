@@ -1,6 +1,6 @@
 /* Tokens locais da página. Não modificam o grid global do body. */
 .about-page-width {
-  width: min(calc(100% - 3rem), 75rem);
+  width: min(calc(100% - 3rem), var(--container-content, 1200px));
   margin-inline: auto;
 }
 
@@ -36,7 +36,7 @@
 
 @media (max-width: 767px) {
   .about-page-width {
-    width: min(calc(100% - 2rem), 75rem);
+    width: min(calc(100% - 2rem), var(--container-content, 1200px));
   }
   .about-edge-tag {
     position: relative;

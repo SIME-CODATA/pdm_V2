@@ -3,7 +3,7 @@ import { Menu, X } from 'lucide-react'
 import { Container } from '@/shared/components/layout/Container'
 import { SearchInput } from '@/shared/components/ui/SearchInput'
 import { NAV_ITEMS } from './navbar.constants'
-import logoNavbar from '@/assets/images/logo_navbar.svg'
+import { siteAssets } from '@/shared/lib/siteAssets'
 
 export function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -22,7 +22,7 @@ export function Navbar() {
           onClick={closeMenu}
         >
           <img
-            src={logoNavbar}
+            src={siteAssets.headerLogo}
             alt="Cidade de São Paulo - Programa de Metas 2025/2028"
             className="h-11 w-auto max-w-60 object-contain"
           />

@@ -17,13 +17,13 @@
   padding: 40px clamp(1.2rem, 4vw, 3rem);
 }
 .about-construction__cover {
-  width: 45rem;
-  height: 40rem;
-  margin: -22px auto -103px;
+  width: min(100%, 45rem);
+  height: min(40rem, 52vw);
+  margin: -12px auto -36px;
   transform: rotate(-10deg);
   filter: drop-shadow(0 9px 6px rgb(0 0 0 / 0.22));
   position: relative;
-  bottom: 1.5rem;
+  bottom: 0;
 }
 .about-construction__cover img {
   width: 100%;

@@ -1,40 +1,115 @@
+import { useState } from 'react'
+import { ArrowRight } from 'lucide-react'
 import { Container } from '@/shared/components/layout/Container'
-
-import { GoalCard } from '../components/GoalCard'
-import { MoreButton } from '../components/MoreButton'
-import { homeContent } from '../data/home.content'
-
+import { useMetas } from '@/features/metas/hooks/useMetas'
+import type { MetaSummary } from '@/features/metas/api/metas.schemas'
+import { MetaModal } from '@/features/metas/components/MetaModal'
+import securityImage from '@/assets/images/seguranca.jpg'
+import newsImage from '@/assets/images/news_image.svg'
+import environmentImage from '@/assets/images/meio_ambiente.svg'
+import streetsBackground from '@/assets/images/Ruas_02_cinza.svg'
 import './style/GoalsSection.css'
 
-export function GoalsSection() {
+const publicMetasPath = '/conheca-as-metas'
+const defaultDescription = 'No Programa de Metas aliam-se o planejamento técnico da gestão e a governança participativa. É uma ferramenta de análise de desempenho, de monitoramento de ações, de fiscalização e de transparência.'
+
+interface GoalsSectionProps {
+  description?: string | null
+}
+
+// Imagens ilustrativas, escolhidas conforme o assunto da meta.
+function getGoalImage(meta: MetaSummary) {
+  const subject = `${meta.eixo.nome} ${meta.titulo}`
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+
+  if (/seguranca|guarda civil|policiamento|videomonitoramento/.test(subject)) return securityImage
+  if (/meio ambiente|sustentabilidade|arborizacao|parques|ambiental|climat|residuos/.test(subject)) return environmentImage
+  return newsImage
+}
+
+function FeaturedCard({ meta, onOpen }: { meta: MetaSummary; onOpen: (meta: MetaSummary) => void }) {
+  const photo = getGoalImage(meta)
+  const color = meta.eixo.cor_principal || '#29245f'
+  const detail = meta as MetaSummary & { tags?: string[] }
+
   return (
-    <section aria-labelledby="goals-section-title" className="pt-6 pb-20 sm:pb-28">
-      <Container>
-        <div className="goals-section__panel rounded-4xl bg-[#F4E9E0] pb-14">
-          <h2
-            id="goals-section-title"
-            className="bg-primary font-display relative -top-5 mx-auto w-[90%] max-w-md rounded-sm px-5 py-3 text-center text-3xl leading-none text-white sm:text-4xl"
-          >
-            Nossas principais frentes
-          </h2>
+    <button
+      type="button"
+      className="pdm-goals__card"
+      onClick={() => onOpen(meta)}
+      aria-label={`Abrir ficha da Meta ${meta.numero}: ${meta.titulo}`}
+    >
+      <div className="pdm-goals__photo">
+        <img src={photo} alt="" loading="lazy" decoding="async" />
+      </div>
 
-          <p className="text-primary mx-auto max-w-xl px-4 text-center font-sans text-base leading-snug">
-            Para dar forma à complexidade do plano e orientar sua leitura, as metas estão divididas
-            em 4 eixos temáticos.
-          </p>
+      <div className="pdm-goals__glass">
+        {/* A fotografia atrás do vidro cria a transição de cor e o desfoque. */}
+        <img className="pdm-goals__glass-image" src={photo} alt="" aria-hidden="true" loading="lazy" decoding="async" />
+        <div className="pdm-goals__glass-frost" aria-hidden="true" />
 
-          {/* Cards ultrapassam as laterais do painel */}
-          <div className="goals-section__cards mt-9 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-            {homeContent.goals.map((goal) => (
-              <GoalCard key={goal.id} goal={goal} />
-            ))}
+        <div className="pdm-goals__card-content">
+          <div className="pdm-goals__card-heading" style={{ color }}>
+            <strong className="font-display pdm-goals__number">META {meta.numero}</strong>
+            <span className="pdm-goals__arrow" style={{ backgroundColor: color }} aria-hidden="true">
+              <ArrowRight size={13} strokeWidth={2.4} />
+            </span>
           </div>
+          <p className="pdm-goals__axis" style={{ color }}>
+            {detail.tags?.[0] || meta.eixo.nome}
+          </p>
+          <p className="pdm-goals__description">{meta.titulo}</p>
+        </div>
+      </div>
+    </button>
+  )
+}
+
+export function GoalsSection({ description }: GoalsSectionProps) {
+  const { data, isPending, error, refetch } = useMetas()
+  const [chosen, setChosen] = useState<MetaSummary | null>(null)
+
+  const codes = ((import.meta.env.VITE_METAS_HOME_FEATURED_CODES as string | undefined) || '')
+    .split(',').map(code => code.trim()).filter(Boolean)
+  const items = data?.metas || []
+  const selected = codes.length
+    ? codes.map(code => items.find(meta => Number(meta.codigo) === Number(code)))
+        .filter((meta): meta is MetaSummary => Boolean(meta))
+    : items
+  const goals = Array.from(new Map(selected.map(meta => [meta.codigo, meta])).values()).slice(0, 5)
+
+  return (
+    <>
+      <section className="pdm-goals" aria-labelledby="home-goals-title">
+        <div className="pdm-goals__header" style={{ backgroundImage: `url(${streetsBackground})` }}>
+          <Container>
+            <h2 id="home-goals-title" className="font-display pdm-goals__title">NOSSAS METAS</h2>
+          </Container>
         </div>
 
-        <div className="mt-4 flex justify-end lg:relative lg:bottom-10 lg:w-365">
-          <MoreButton />
+        <div className="pdm-goals__panel">
+          {isPending ? (
+            <p className="pdm-goals__feedback" role="status">Carregando metas publicadas...</p>
+          ) : error && !goals.length ? (
+            <div className="pdm-goals__feedback" role="alert">
+              <p>Não foi possível carregar as metas publicadas.</p>
+              <button type="button" onClick={() => void refetch()} className="pdm-goals__retry">Tentar novamente</button>
+            </div>
+          ) : goals.length ? (
+            <div className="pdm-goals__cards">
+              {goals.map(meta => <FeaturedCard key={meta.codigo} meta={meta} onOpen={setChosen} />)}
+            </div>
+          ) : (
+            <p className="pdm-goals__feedback">Nenhuma meta pública disponível nesta seleção.</p>
+          )}
+
+          <p className="pdm-goals__intro">{description?.trim() || defaultDescription}</p>
+          <a href={publicMetasPath} className="font-display pdm-goals__more">
+            Conheça todas as metas <ArrowRight size={17} aria-hidden="true" />
+          </a>
         </div>
-      </Container>
-    </section>
+      </section>
+      <MetaModal summary={chosen} onClose={() => setChosen(null)} />
+    </>
   )
 }

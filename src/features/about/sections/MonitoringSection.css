@@ -1,6 +1,7 @@
 .about-monitoring__background {
   background: #eaeaea;
-  margin-right: clamp(0px, 8vw, 7rem);
+  margin-inline: auto;
+  width: 100%;
 }
 .about-monitoring__layout {
   display: grid;
@@ -18,7 +19,7 @@
   width: 100%;
   max-height: 515px;
   object-fit: contain;
-  margin-top: -9rem;
+  margin-top: -3rem;
 }
 .about-monitoring__mock {
   width: min(100%, 520px);
