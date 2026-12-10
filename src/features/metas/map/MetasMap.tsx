@@ -577,10 +577,6 @@ export function MetasMap({
         }
       }
     }
-    if (initialized.current) sync()
-    else map.once('load', sync)
-    return () => { map.off('load', sync) }
-  }, [mask])
 
     if (initialized.current) void load()
     else map.once('load', load)
