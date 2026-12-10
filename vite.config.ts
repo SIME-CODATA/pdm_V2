@@ -13,10 +13,15 @@ export default defineConfig({
   server: {
     proxy: {
         '/pdm-api': {
+            target: 'https://projetos.codata.prefeitura.sp.gov.br',
+            changeOrigin: true,
+            secure: true,
+            rewrite: (path) => path.replace(/^\/pdm-api/, ''),
+        },
+        '/backend/api/media': {
         target: 'https://projetos.codata.prefeitura.sp.gov.br',
         changeOrigin: true,
         secure: true,
-        rewrite: (path) => path.replace(/^\/pdm-api/, ''),
         },
     },
  },

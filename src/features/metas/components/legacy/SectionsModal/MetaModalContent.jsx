@@ -13,7 +13,7 @@ export default function MetaModalContent({ meta }) {
               <h3 style={{ color: corPrincipal }} className="text-base lg:text-4xl">
                 {card.projecao.titulo}
               </h3>
-              <p className="lg:text-2xl text-xs roboto-regular w-full break-words">
+              <p className="lg:text-2xl text-xs roboto-regular w-full wrap-break-word">
                 {card.projecao.valor}
               </p>
             </div>
@@ -24,10 +24,10 @@ export default function MetaModalContent({ meta }) {
               <h3 style={{ color: corPrincipal }} className="text-base lg:text-4xl font-bebas-bold">
                 Órgão
               </h3>
-              <section style={{ color: corPrincipal }} className="!flex flex-wrap lg:flex-row w-full gap-2">
+              <section style={{ color: corPrincipal }} className="flex! flex-wrap lg:flex-row w-full gap-2">
                 {card.orgaos_responsaveis.valor.map((sigla, index) => (
-                    <span className="flex flex-row" key={index}>
-                        <h6 className="lg:text-5xl text-xl font-bebas-book flex flex-row">{sigla} • </h6>
+                    <span className="flex flex-row " key={index}>
+                        <h6 className="lg:text-5xl text-xl font-extralight! flex flex-row">{sigla} • </h6>
                     </span>
                 ))}
               </section>
